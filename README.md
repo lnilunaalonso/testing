@@ -2,6 +2,7 @@
 
 > Una aplicación web interactiva diseñada para visualizar, organizar y monitorear operaciones de patio mediante una experiencia clara, dinámica y orientada a datos.
 
+
 **Yard Management Pro** es una solución desarrollada con **Python**, **Streamlit** y **Plotly Express** que transforma la información operativa del patio en visualizaciones interactivas, facilitando la toma de decisiones y el seguimiento de los movimientos, recursos y actividades logísticas.
 
 ---
@@ -38,4 +39,4 @@ Sigue estos pasos para ejecutar el proyecto en tu equipo.
 Abre una terminal y ejecuta:
 
 ```bash
-git clone https://github.com/tu-usuario/tu-repositorio.git
+git clone https://github.com/tu-usuario/tu-repositorio.git    URL de la app: https://yard-management-testing.onrender.com/
