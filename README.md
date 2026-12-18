@@ -39,4 +39,5 @@ Sigue estos pasos para ejecutar el proyecto en tu equipo.
 Abre una terminal y ejecuta:
 
 ```bash
-git clone https://github.com/tu-usuario/tu-repositorio.git    URL de la app: https://yard-management-testing.onrender.com/
+git clone https://github.com/tu-usuario/tu-repositorio.git    
+URL de la app: https://yard-management-testing.onrender.com/
